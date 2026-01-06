@@ -1,0 +1,4 @@
+trusted_sources:
+  - name: "BloombergCentralBanks"
+    kind: "bloomberg_central_banks"
+    section_url: "https://www.bloomberg.com/economics/central-banks"

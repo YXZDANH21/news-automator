@@ -1,0 +1,59 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===============================
+# Environment variables / secrets
+# ===============================
+.env
+.env.*
+*.secret
+*.secrets
+
+# ===============================
+# Playwright (VERY IMPORTANT)
+# ===============================
+.playwright/
+playwright/.cache/
+storage_state.json
+storage_state*.json
+
+# ===============================
+# Databases (deduplication state)
+# ===============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===============================
+# Logs & runtime output
+# ===============================
+logs/
+out/
+
+# ===============================
+# OS / Editor noise
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

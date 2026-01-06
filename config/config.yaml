@@ -1,0 +1,38 @@
+poll_seconds: 120
+
+currencies: [USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD]
+
+global_keywords:
+  - "central bank"
+  - "interest rate"
+  - "rate hike"
+  - "rate cut"
+  - "inflation"
+  - "cpi"
+  - "ppi"
+  - "jobs"
+  - "nfp"
+  - "gdp"
+  - "yield"
+
+currency_keywords:
+  USD: ["fed", "fomc", "powell", "treasury"]
+  EUR: ["ecb", "lagarde"]
+  GBP: ["boe", "bank of england", "bailey"]
+  JPY: ["boj", "bank of japan", "ueda"]
+  CHF: ["snb", "swiss national bank"]
+  CAD: ["boc", "bank of canada"]
+  AUD: ["rba", "reserve bank of australia"]
+  NZD: ["rbnz", "reserve bank of new zealand"]
+
+publisher:
+  type: "console"   # console | file
+  file_path: "out/alerts.jsonl"
+
+storage:
+  sqlite_path: "out/news_automator.sqlite3"
+
+bloomberg:
+  storage_state_path: ".playwright/storage_state.json"
+  headless: true
+  user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"

@@ -1,0 +1,21 @@
+[project]
+name = "news-automator"
+version = "0.1.0"
+description = "Automated news gathering and alerting for FX traders (MVP: Bloomberg Central Banks)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.45.0",
+  "PyYAML>=6.0.0",
+  "beautifulsoup4>=4.12.0",
+  "python-dateutil>=2.9.0",
+]
+
+[project.scripts]
+news-automator = "news_automator.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
